@@ -199,7 +199,7 @@ mod tests {
 
     #[test]
     fn test_addresses() {
-        assert_eq!(AddressSearch::addresses().len(), 124496);
+        assert_eq!(AddressSearch::addresses().len(), 124514);
     }
 
     #[test]
