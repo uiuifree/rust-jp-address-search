@@ -176,7 +176,7 @@ cargo run --release --example bench
 | データ | 出典 | 同梱データの版 |
 |---|---|---|
 | 都道府県・市区町村 | 総務省「[全国地方公共団体コード](https://www.soumu.go.jp/denshijiti/code.html)」 | 令和6年1月1日現在 |
-| 郵便番号 | 日本郵便「[住所の郵便番号(1レコード1行、UTF-8形式)](https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html)」 | 2026年6月版 |
+| 郵便番号 | 日本郵便「[住所の郵便番号(1レコード1行、UTF-8形式)](https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html)」 | 2026年11月30日更新版 |
 | 市区町村の代表点 | 国土数値情報「[市区町村役場等及び公的集会施設データ](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-P05-v3_0.html)」(国土交通省) | 令和4年度版 |
 
 市区町村の代表点は「国土数値情報(国土交通省)」を加工して作成しています
