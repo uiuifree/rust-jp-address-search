@@ -1,6 +1,6 @@
 [package]
 name = "jp-address-search"
-version = "0.3.1"
+version = "0.3.2"
 edition = "2021"
 rust-version = "1.80"
 description = "Fast, zero-dependency Japanese address search: postal code (zipcode) to address, prefecture and city master data, and municipality latitude/longitude. 日本の郵便番号・住所検索・市区町村の緯度経度取得ライブラリ"
